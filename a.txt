@@ -1,1 +1,2 @@
 Hello a
+New content added to a.txt
